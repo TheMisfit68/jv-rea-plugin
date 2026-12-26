@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#115E59"/><g stroke="white" fill="none" stroke-width="5" stroke-linecap="round"><circle cx="27" cy="27" r="16"/><path d="M39 39L53 53M23 22l-5 5 5 5M31 22l5 5-5 5"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <title>JV REA — twee identieke appvensters</title>
+  <defs>
+    <linearGradient id="tile" x2="0.8" y2="1">
+      <stop stop-color="#14877E"/>
+      <stop offset="1" stop-color="#06344A"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="29" fill="url(#tile)"/>
+  <rect x="16" y="21" width="70" height="60" rx="12" fill="#68F5D5"/>
+  <rect x="22" y="37" width="58" height="38" rx="6" fill="#10545B"/>
+  <rect x="42" y="47" width="70" height="60" rx="12" fill="#FAFFFF" stroke="#0B4952" stroke-width="6"/>
+  <rect x="42" y="47" width="70" height="60" rx="12" fill="#FAFFFF"/>
+  <rect x="48" y="63" width="58" height="38" rx="6" fill="#10545B"/>
+  <g fill="#10545B">
+    <circle cx="27" cy="29" r="3"/><circle cx="37" cy="29" r="3"/>
+    <circle cx="53" cy="55" r="3"/><circle cx="63" cy="55" r="3"/>
+  </g>
+  <path d="M68 74l-9 8 9 8m18-16 9 8-9 8" stroke="#68F5D5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
