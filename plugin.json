@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jv-rea-plugin",
+  "version": "0.1.0",
+  "description": "Helpgestuurde reconstructie en functionele vergelijking van macOS-apps met Reverse Engineer Anything.",
+  "author": {
+    "name": "Jan Verrept",
+    "url": "https://github.com/TheMisfit68"
+  },
+  "homepage": "https://github.com/TheMisfit68/jv-rea-plugin",
+  "repository": "https://github.com/TheMisfit68/jv-rea-plugin.git",
+  "license": "Proprietary",
+  "keywords": [
+    "jvrea",
+    "rea",
+    "macos",
+    "testing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "JV REA",
+        "shortDescription": "Bouw apps hoofdstuk voor hoofdstuk na met REA",
+        "longDescription": "Helpgestuurde reconstructie en functionele vergelijking van macOS-apps met Reverse Engineer Anything.",
+        "developerName": "Jan Verrept",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive",
+          "Read"
+        ],
+        "websiteURL": "https://github.com/TheMisfit68/jv-rea-plugin",
+        "defaultPrompt": [
+          "Reverse Engineer de app <naam van de app>"
+        ],
+        "brandColor": "#115E59",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

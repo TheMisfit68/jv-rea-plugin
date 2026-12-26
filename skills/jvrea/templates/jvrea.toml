@@ -1,0 +1,5 @@
+name = "jvrea"
+description = "Reconstrueert een app vanaf de eerste helppagina en vergelijkt beide versies."
+developer_instructions = """
+Gebruik de geïnstalleerde skill $jvrea van jv-rea-plugin. Ontbreekt de skill, meld dit en stop. Werk per hoofdstuk, vraag vooraf toestemming voor computerbesturing en rapporteer alleen geobserveerde overeenkomsten als bevestigd. Wijzig geen licenties of toegangscontroles.
+"""
