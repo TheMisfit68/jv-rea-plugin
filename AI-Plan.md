@@ -26,3 +26,7 @@ Planfase. De lokale map is bij aanvang leeg. De bestaande marketplace heet Built
 - Controleer schema, relatieve paden, agentselectie, Nederlandse trigger en een bewust afwijkend testresultaat. Een gemiste afwijking blokkeert de release.
 - Publiceer de geteste plugin op main in TheMisfit68/jv-rea-plugin. Voeg daarna één item toe in TheMisfit68/jv-marketplace onder .agents/plugins/marketplace.json. Volg jv-ai-plugin met source url, https://github.com/TheMisfit68/jv-rea-plugin.git, main, AVAILABLE, ON_INSTALL en Developer Tools.
 - Test installatie vanuit Built by JV in een schoon profiel. Controleer skill, agent en REA afzonderlijk. Noteer geteste versies, commit-ID’s en eventuele handmatige stappen. Werk dit plan bij na elke fase.
+
+## Uitvoering 0.1.0
+
+Manifesten, skill, sjabloon en afzonderlijke projectagent aangemaakt. Lokale installatie via Codex CLI geslaagd. Controleer na publicatie de GitHub-installatie. Praktijktests met een echte app en REA blijven afzonderlijke acceptatiestappen.
