@@ -1,6 +1,6 @@
 {
   "name": "jv-rea-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Helpgestuurde reconstructie en functionele vergelijking van macOS-apps met Reverse Engineer Anything.",
   "author": {
     "name": "Jan Verrept",
@@ -32,6 +32,6 @@
     ],
     "brandColor": "#115E59",
     "composerIcon": "./assets/icon.svg",
-    "logo": "./assets/icon.svg"
+    "logo": "./assets/icon.png"
   }
 }
