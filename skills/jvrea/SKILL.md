@@ -2,7 +2,7 @@
 name: jvrea
 description: Reverse Engineer de app of Reconstrueer de app met Reverse Engineer Anything, Hopper en een subsessie per hoofdstuk.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Reverse Engineering
