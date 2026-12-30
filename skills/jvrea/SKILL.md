@@ -22,6 +22,12 @@ Bij gebrek aan een werkkopie kan de agent alsnog de applicatie opzoeken in de ap
 
 De hoofdagent vraagt bij de start toestemming voor computerbesturing in ChatGPT/Codex voor zichzelf en de betrokken subagents, voor de duur van het project. Controleer de feitelijke toegang per sessie. Respecteer macOS-beveiliging en stop bij ontbrekende of ingetrokken toestemming.
 
+Aangezien de gereconstrueerde app een Swift-toepassing zal zijn, dienen ook volgende plugins geladen te zijn aan het begin van het project:
+- jv-coding-style-plugin
+- jv-git-plugin
+
+deze beide skills zijn onderdeel van elke prompt die door de eingebruiker wordt ingegeven.
+
 ### Verwachte uitkomst:
 
 Het resultaat is een exact duplicaat van de volledige applicatie zowel wat betreft de GUI als alle onderliggend geïmplementeerde functionaliteit .
@@ -46,14 +52,16 @@ Bij de reconstructie wordt voor de beoogde functionaliteit de volledige manual o
 
 ### Subagents/Delegatie en extra Subsessies.
 
-Voor elk hoofdstuk van de help/manual (t.t.z. per beschreven deelfunctionaliteit) wordt een aparte dedicated subagent/subsessie gestart die dat specifiek hoofdstuk of die deelfunctionaliteit afhandelt.
-De manual/help kan bestaan uit:
+Allereerst wordt voor elk hoofdstuk van de help/manual (t.t.z. per beschreven deelfunctionaliteit) een aparte dedicated subagent/subsessie gestart die dat specifiek hoofdstuk of die deelfunctionaliteit  later zelstandig afhandelt.
+Die subsessies verschijnen aaanvankelijk als vertakte sessie in ChatGPT/Codex.
+Het opdelen in die hoofstukken van meet af aan geeft een beter overzicht van de onderdelen waarvoor reeds werk is uitgevoerd en de stand ervan.
+De subagent ontvangt opdrachten van de orchestrator en geeft duidelijk resutaten terug zoals beshreven in JVAI.
 
+De manual/help kan bestaan uit:
 - een .pdf,
 - een html link naar een online pagina
 - een helpfunctie ingebouwd in de applicatie.
 
-Elke subagent meldt het afwerken van zijn deel van de reconstructie met een duidelijke checkmark (✅) in zijn resultaat.
 Op gepaste tijden mag een sessie afsplitsen naar een nieuwe sessie met een overdracht van de nog noodzakelijke info,
 dit om te voorkomen dat een sessie zijn context te lang wordt meegedragen.
 
