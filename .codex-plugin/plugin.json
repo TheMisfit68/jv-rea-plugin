@@ -1,6 +1,6 @@
 {
   "name": "jv-rea-plugin",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Helpgestuurde reconstructie en functionele vergelijking van macOS-apps met Reverse Engineer Anything en Hopper.",
   "author": {
     "name": "Jan Verrept",
